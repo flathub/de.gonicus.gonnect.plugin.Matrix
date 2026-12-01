@@ -2,7 +2,7 @@ id: de.gonicus.gonnect.plugin.Matrix
 runtime: de.gonicus.gonnect
 runtime-version: 'stable'
 branch: "3"
-sdk: org.kde.Sdk//6.10
+sdk: org.kde.Sdk//6.11
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
 build-extension: true

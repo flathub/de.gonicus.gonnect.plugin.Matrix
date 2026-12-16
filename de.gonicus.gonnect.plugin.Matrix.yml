@@ -30,8 +30,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/gonicus/gouda-matrix.git
-        tag: v0.10.1
-        commit: 100b3c7b0446c30e453556dfa33469703b99cc7b
+        tag: v0.11.0
+        commit: cfe11e050ab48db40726c0c9c0edf520b48f7f64
       - type: file
         path: de.gonicus.gonnect.plugin.Matrix.metainfo.xml
       - cargo-sources.yml
